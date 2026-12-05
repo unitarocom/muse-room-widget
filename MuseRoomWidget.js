@@ -45,7 +45,7 @@ async function main() {
     pill.backgroundColor = new Color("#000000", 0.55);
     pill.cornerRadius = 10;
     pill.setPadding(6, 10, 6, 10);
-    const line1 = pill.addText("🪙 " + state.points + " ・ タワー" + state.towers + "本 ・ " + state.phase + "（" + state.clutter + "件）");
+    const line1 = pill.addText(state.caption || ("🪙 " + state.points));
     line1.font = Font.boldSystemFont(12);
     line1.textColor = Color.white();
     if (isLarge && state.goalName) {
